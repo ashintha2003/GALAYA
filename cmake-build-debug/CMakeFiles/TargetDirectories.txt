@@ -1,0 +1,3 @@
+C:/Users/Anjana/CLionProjects/GALAYA/cmake-build-debug/CMakeFiles/GALAYA.dir
+C:/Users/Anjana/CLionProjects/GALAYA/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Anjana/CLionProjects/GALAYA/cmake-build-debug/CMakeFiles/rebuild_cache.dir
